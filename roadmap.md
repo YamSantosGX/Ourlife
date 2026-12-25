@@ -1,7 +1,7 @@
 # Current tasks
 
 - [x] Prepare a separate animated full-website launch storyboard for Love with Brazilian Portuguese narration and real public screens.
-- [ ] Obtain approval of the launch storyboard and unestimated animation spending, then render and verify the launch video.
+- [ ] Obtain approval of the revised approximately 40-second launch storyboard with Brazilian Portuguese narration, fictional couple photos, example dates, and an isolated simulated registration/login walkthrough; then obtain spending authorization, render, and verify. Revised script: Files videos/love-launch/roteiro-v2.md. No private data or real accounts may be used for the demo.
 
 - [x] Prepare Love’s 20-second creator video script and storyboard.
 - [x] Receive approval of the script and storyboard before production references.
