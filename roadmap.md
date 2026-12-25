@@ -1,5 +1,8 @@
 # Current tasks
 
+- [x] Prepare a separate animated full-website launch storyboard for Love with Brazilian Portuguese narration and real public screens.
+- [ ] Obtain approval of the launch storyboard and unestimated animation spending, then render and verify the launch video.
+
 - [x] Prepare Love’s 20-second creator video script and storyboard.
 - [x] Receive approval of the script and storyboard before production references.
 - [x] After storyboard approval, capture real accessible app screens and prepare creator references and keyframes.
