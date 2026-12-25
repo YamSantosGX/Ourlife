@@ -2,7 +2,7 @@
 
 - [x] Prepare a separate animated full-website launch storyboard for Love with Brazilian Portuguese narration and real public screens.
 - [x] Receive approval of the revised approximately 40-second launch storyboard with Brazilian Portuguese narration, fictional couple photos, example dates, and an isolated simulated registration/login walkthrough.
-- [ ] Obtain separate spending authorization for the three fictional couple images, Brazilian Portuguese narration, and animation; then render and verify. Revised approved script: Files videos/love-launch/roteiro-v2.md. No private data or real accounts may be used for the demo. Latest reported balance: 1.50 credits; animation cost cannot be estimated in advance. Do not generate before authorization.
+- [ ] Launch video production paused by the user's choice to wait for more credits. Resume only after a new explicit request and spending authorization for the three fictional couple images, Brazilian Portuguese narration, and animation; then render and verify. Revised approved script: Files videos/love-launch/roteiro-v2.md. No private data or real accounts may be used for the demo. Animation cost cannot be estimated in advance. Do not generate or resume automatically when credits renew.
 
 - [x] Prepare Love’s 20-second creator video script and storyboard.
 - [x] Receive approval of the script and storyboard before production references.
